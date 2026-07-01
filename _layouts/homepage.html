@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+
+    <title>{{ site.title }} | {{ site.university | default: site.affiliation }}</title>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="google-site-verification" content="TYLn-H-xDAEYWr7j_qpCDwJz4I4nOItnL9fIjei2ymg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ site.description }}">
+    {% if site.keywords %}
+    <meta name="keywords" content="{{ site.keywords }}">
+    {% endif %}
+    {% if site.canonical %}
+    <link rel="canonical" href="{{ site.canonical }}"/>
+    {% endif %}
+
+    <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
+    <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
+    <script src="./assets/js/favicon-switcher.js" type="application/javascript"></script>
+
+    <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin=anonymous>
+    <link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css integrity="sha256-+N4/V/SbAFiW1MPBCXnfnP9QSN3+Keu+NlB+0ev/YKQ=" crossorigin=anonymous>
+
+    <link rel="stylesheet" href="./assets/css/style.css?v={{ site.time | date: '%Y%m%d%H%M' }}">
+
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <header class="profile-header">
+        <div class="profile-text">
+          <h1>{{ site.title }}</h1>
+
+          <div class="header-info">
+            {% if site.position %}
+            <div class="header-position">{{ site.position }}</div>
+            {% endif %}
+            {% if site.affiliation %}
+            <div class="header-affiliation">
+              <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+            </div>
+            {% endif %}
+            {% if site.university %}
+            <div class="header-affiliation">
+              <a href="{{ site.university_link }}" rel="noopener"><autocolor>{{ site.university }}</autocolor></a>
+            </div>
+            {% endif %}
+            {% if site.email %}
+            <div class="header-email"><email>{{ site.email }}</email></div>
+            {% endif %}
+          </div>
+
+          <div class="social-icons">
+          {% if site.google_scholar %}
+          <a href="{{ site.google_scholar }}" target="_blank" rel="noopener">
+            <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
+          </a>
+          {% endif %}
+
+          {% if site.cv_link %}
+          <a href="{{ site.cv_link }}" target="_blank" rel="noopener">
+            <i class="ai ai-cv" style="font-size:1.3rem;"></i>
+          </a>
+          {% endif %}
+
+          {% if site.github_link %}
+          <a href="{{ site.github_link }}" target="_blank" rel="noopener">
+            <i class="fab fa-github"></i>
+          </a>
+          {% endif %}
+
+          {% if site.linkedin %}
+          <a href="{{ site.linkedin }}" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          {% endif %}
+
+          {% if site.twitter %}
+          <a href="{{ site.twitter }}" target="_blank" rel="noopener">
+            <i class="fab fa-twitter"></i>
+          </a>
+          {% endif %}
+          </div>
+        </div>
+
+        {% if site.avatar %}
+        <div class="profile-avatar">
+          <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        </div>
+        {% endif %}
+      </header>
+
+      <section>
+
+      {{ content }}
+
+      {% if site.enable_footnote %}
+      <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
+      {% endif %}
+
+      </section>
+
+    </div>
+    <footer class="site-footer">
+      <p class="last-updated">Last updated: {{ site.time | date: "%b %Y" }}</p>
+      <span class="footer-meta-sep" aria-hidden="true"></span>
+      <div class="extreme-tracking" aria-label="Site analytics">
+        <script src="https://efreecode.com/js.js" id="eXF-winnie-0" async defer></script>
+      </div>
+    </footer>
+    <script src="./assets/js/news-toggle.js"></script>
+  </body>
+</html>
