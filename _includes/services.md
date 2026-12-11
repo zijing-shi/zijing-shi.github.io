@@ -22,6 +22,14 @@
     <span class="entry-year">2026</span>
     <span class="entry-desc">Workshop Chair, DICTA 2026</span>
   </div>
+  <div class="entry">
+    <span class="entry-year">2026</span>
+    <span class="entry-desc">Workshop Organizer, <a href="https://yenanliu.github.io/ajcai2026-workshop/" target="_blank">Reliable Agentic AI: From Foundation Models to Real-World Systems</a>, AJCAI 2026</span>
+  </div>
+  <div class="entry">
+    <span class="entry-year">2026</span>
+    <span class="entry-desc">Tutorial Presenter, <a href="https://dicta2026.dictaconference.org/workshop_tutorial.html" target="_blank">Visual Agents for Computer Use: Perception, Reasoning, and Safety</a>, DICTA 2026</span>
+  </div>
 </div>
 
 <p class="reviewer-intro">Peer reviewer</p>
