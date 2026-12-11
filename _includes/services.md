@@ -3,11 +3,10 @@
 <div class="service-entries">
   <div class="entry">
     <span class="entry-year">2024</span>
-    <span class="entry-desc">Teaching Assistant, Introduction to Artificial Intelligence, UTS (Undergraduate 41040; Postgraduate 42172)</span>
-  </div>
-  <div class="entry">
-    <span class="entry-year">2024</span>
-    <span class="entry-desc">Teaching Assistant (Online), Oxford Machine Learning Summer School (OxML)</span>
+    <ul class="entry-items">
+      <li><span class="entry-role">Teaching Assistant</span>, Introduction to Artificial Intelligence, UTS (Undergraduate 41040; Postgraduate 42172)</li>
+      <li><span class="entry-role">Teaching Assistant (Online)</span>, Oxford Machine Learning Summer School (OxML)</li>
+    </ul>
   </div>
 </div>
 
@@ -16,19 +15,12 @@
 <div class="service-entries">
   <div class="entry">
     <span class="entry-year">2026</span>
-    <span class="entry-desc">Publication Chair, AJCAI 2026</span>
-  </div>
-  <div class="entry">
-    <span class="entry-year">2026</span>
-    <span class="entry-desc">Workshop Chair, DICTA 2026</span>
-  </div>
-  <div class="entry">
-    <span class="entry-year">2026</span>
-    <span class="entry-desc">Workshop Organizer, <a href="https://yenanliu.github.io/ajcai2026-workshop/" target="_blank">Reliable Agentic AI: From Foundation Models to Real-World Systems</a>, AJCAI 2026</span>
-  </div>
-  <div class="entry">
-    <span class="entry-year">2026</span>
-    <span class="entry-desc">Tutorial Presenter, <a href="https://dicta2026.dictaconference.org/workshop_tutorial.html" target="_blank">Visual Agents for Computer Use: Perception, Reasoning, and Safety</a>, DICTA 2026</span>
+    <ul class="entry-items">
+      <li><span class="entry-role">Publication Chair</span>, AJCAI 2026</li>
+      <li><span class="entry-role">Workshop Organizer</span>, AJCAI 2026 — <a href="https://yenanliu.github.io/ajcai2026-workshop/" target="_blank">Reliable Agentic AI: From Foundation Models to Real-World Systems</a></li>
+      <li><span class="entry-role">Workshop Chair</span>, DICTA 2026</li>
+      <li><span class="entry-role">Tutorial Presenter</span>, DICTA 2026 — <a href="https://dicta2026.dictaconference.org/workshop_tutorial.html" target="_blank">Visual Agents for Computer Use: Perception, Reasoning, and Safety</a></li>
+    </ul>
   </div>
 </div>
 
@@ -37,7 +29,7 @@
 <div class="reviewer">
   <div class="reviewer-row">
     <span class="reviewer-label">Journals</span>
-    <span class="reviewer-content">Neural Computing and Applications, IEEE Transactions on Artificial Intelligence</span>
+    <span class="reviewer-content">Transactions on Machine Learning Research (TMLR), Neural Computing and Applications, IEEE Transactions on Artificial Intelligence</span>
   </div>
   <div class="reviewer-row">
     <span class="reviewer-label">Conferences</span>
